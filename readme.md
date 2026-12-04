@@ -1,8 +1,6 @@
 # Arboreus.Systems Examples
 
-[![GitHub Stars](https://shields.io)](https://github.com/ArboreusSystems/arboreus_examples)
-[![License](https://shields.io)](#licensing)
-[![YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems)
+[![ArboreusSystems on YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems)
 
 Production-oriented reference implementations and architectural examples maintained by [Arboreus Systems](https://arboreus.systems). Covers low-level systems programming, high-concurrency distributed backends (Erlang/OTP, Yaws), and native/cross-platform UI architectures. Video walkthroughs and implementation breakdowns are published on the [ArboreusSystems YouTube channel](https://youtube.com).
 
@@ -52,4 +50,4 @@ Components in this repository are dual-scoped by directory under the following o
 ## References
 
 * **Organization:** [arboreus.systems](https://arboreus.systems)
-* **Video Walkthroughs:** [://youtube.com](https://github.com/ArboreusSystems/arboreus_examples)
+* **Video Walkthroughs:** [://youtube.com](https://www.youtube.com/@ArboreusSystems)
