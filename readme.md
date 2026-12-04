@@ -1,22 +1,55 @@
-# The Arboreus.Systems examples
+# Arboreus.Systems Examples
 
-Real world examples of using C, Perl, Erlang, Qt/QML, C++, Objective-C, Swift and other.
-The recorded videos published here https://www.youtube.com/@ArboreusSystems
+[![GitHub Stars](https://shields.io)](https://github.com/ArboreusSystems/arboreus_examples)
+[![License](https://shields.io)](#licensing)
+[![YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems)
 
-Objective-C and Swift examples is real world mobile applications that might be used for studying purposes even for beginners.
+Production-oriented reference implementations and architectural examples maintained by [Arboreus Systems](https://arboreus.systems). Covers low-level systems programming, high-concurrency distributed backends (Erlang/OTP, Yaws), and native/cross-platform UI architectures. Video walkthroughs and implementation breakdowns are published on the [ArboreusSystems YouTube channel](https://youtube.com).
 
-Qt/QML is for studying cross-platform mobile developing.
+## Architecture & Directory Layout
 
-This examples covered by different types of licenses:
+```text
+arboreus_examples/
+├── c/               # Low-level C implementations
+├── cmake/           # Modular CMake build definitions and toolchains
+├── cpp/             # Modern C++ systems modules
+├── erlang/          # Erlang/OTP applications and Yaws web server integrations
+├── objective-c/     # Native Apple platform implementations
+├── perl/            # System scripting and text/data processing
+├── qt5/             # Qt 5 & QML cross-platform GUI modules
+├── qt6/             # Qt 6 & QML cross-platform GUI modules
+├── rust/            # Memory-safe systems components
+├── swift/           # Native iOS/macOS applications
+├── swiftui/         # Declarative SwiftUI views and state patterns
+├── INFO             # Repository metadata
+└── readme.md        # Documentation
+```
 
-* C - BSD License
-* CPP - BSD License
-* CMake - BSD License
-* Erlang - BSD License
-* Objective-C - BSD License
-* Perl - BSD License
-* Qt5 - LGPL v2 License
-* Qt6 - LGPL v2 License
-* Rust - BSD License
-* Swift - BSD License
-* Swift UI - BSD License
+## Build & Execution
+
+Clone the repository and navigate to the target stack directory:
+
+```bash
+git clone https://github.com
+cd arboreus_examples
+```
+
+* **C / C++ (`cmake/`, `c/`, `cpp/`):** Build via standard out-of-source CMake workflows (`cmake -B build && cmake --build build`).
+* **Rust (`rust/`):** Build and execute via Cargo (`cargo build --release` / `cargo run`).
+* **Erlang/OTP (`erlang/`):** Compile modules via `erlc` or `rebar3` depending on the subproject structure.
+* **Qt5 / Qt6 (`qt5/`, `qt6/`):** Configure via `qmake` or CMake (`Qt5`/`Qt6` SDK required) or open directly in Qt Creator.
+* **iOS / macOS (`objective-c/`, `swift/`, `swiftui/`):** Open the target `.xcodeproj` or `Package.swift` in Xcode.
+
+## Licensing
+
+Components in this repository are dual-scoped by directory under the following open-source licenses:
+
+| Directories | License |
+| :--- | :--- |
+| `c/`, `cpp/`, `cmake/`, `erlang/`, `objective-c/`, `perl/`, `rust/`, `swift/`, `swiftui/` | **BSD License** |
+| `qt5/`, `qt6/` | **LGPL v2 License** |
+
+## References
+
+* **Organization:** [arboreus.systems](https://arboreus.systems)
+* **Video Walkthroughs:** [://youtube.com](https://github.com/ArboreusSystems/arboreus_examples)
