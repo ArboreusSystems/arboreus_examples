@@ -1,7 +1,6 @@
 # Arboreus.Systems Examples
 
-[![ArboreusSystems on YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems)
-[![ArboreusSystems in Telegram](https://shields.io)](https://t.me/ArboreusSystems)
+Arboreus on [![YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems) / [![Telegram](https://shields.io)](https://t.me/ArboreusSystems)
 
 Production-oriented reference implementations and architectural examples maintained by [Arboreus Systems](https://arboreus.systems). Covers low-level systems programming, high-concurrency distributed backends (Erlang/OTP, Yaws), and native/cross-platform UI architectures.
 
