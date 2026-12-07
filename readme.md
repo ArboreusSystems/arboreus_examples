@@ -1,8 +1,11 @@
 # Arboreus.Systems Examples
 
 [![ArboreusSystems on YouTube](https://shields.io)](https://www.youtube.com/@ArboreusSystems)
+[![ArboreusSystems in Telegram](https://shields.io)](https://t.me/ArboreusSystems)
 
 Production-oriented reference implementations and architectural examples maintained by [Arboreus Systems](https://arboreus.systems). Covers low-level systems programming, high-concurrency distributed backends (Erlang/OTP, Yaws), and native/cross-platform UI architectures.
+
+Support writing new examples via [![Tribute](https://shields.io)](https://web.tribute.tg/d/VRE) or via [![Telegram](https://shields.io)](https://t.me/tribute/app?startapp=dVRE) or just give the star to this repository.
 
 ## Architecture & Directory Layout
 
