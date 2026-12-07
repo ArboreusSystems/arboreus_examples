@@ -52,4 +52,3 @@ Components in this repository are dual-scoped by directory under the following o
 ## References
 
 * **Organization:** [arboreus.systems](https://arboreus.systems)
-* **Video Walkthroughs:** [ArboreusSystems on Youtube](https://www.youtube.com/@ArboreusSystems)
