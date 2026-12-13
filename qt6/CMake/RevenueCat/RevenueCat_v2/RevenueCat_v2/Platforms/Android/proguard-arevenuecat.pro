@@ -1,0 +1,1 @@
+../../../ARevenueCat_v2/Platforms/Android/proguard-arevenuecat.pro
